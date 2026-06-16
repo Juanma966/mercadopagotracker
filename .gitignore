@@ -1,0 +1,28 @@
+# .NET
+bin/
+obj/
+*.user
+.vs/
+
+# Logs
+*.log
+
+# Node / frontend
+node_modules/
+frontend/dist/
+
+# Entorno
+.env
+appsettings.Production.json
+appsettings.Development.json
+frontend/.env.local
+
+# Data Protection keys (si se montan en disco local)
+keys/
+
+# Resultados de tests
+TestResults/
+
+# IDE / OS
+.idea/
+Thumbs.db

@@ -1,0 +1,17 @@
+{
+  "Logging": {
+    "LogLevel": {
+      "Default": "Debug"
+    }
+  },
+  "ConnectionStrings": {
+    "Default": "Host=localhost;Port=5432;Database=mp_tracker;Username=mp_user;Password=changeme"
+  },
+  "Jwt": {
+    "SigningKey": "clave-de-desarrollo-no-usar-en-produccion-cambiar-esto"
+  },
+  "Seed": {
+    "AdminEmail": "admin@local.test",
+    "AdminPassword": "changeme-password-segura"
+  }
+}

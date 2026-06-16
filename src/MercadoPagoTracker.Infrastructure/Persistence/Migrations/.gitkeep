@@ -1,0 +1,8 @@
+Esta carpeta queda vacía hasta que se ejecute:
+
+    ./scripts/generar-migracion-inicial.sh
+
+(requiere dotnet-ef instalado y el SDK de .NET). Ahí se generará la
+migración "InitialCreate" con el esquema completo (transacciones,
+cuentas_mercado_pago, outbox_events, refresh_tokens, y las tablas de
+Identity), que luego se aplica automáticamente al arrancar la Api.
